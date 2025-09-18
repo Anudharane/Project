@@ -1,6 +1,6 @@
 import React from 'react'
 import Header from './Components/Header'
-import Slider from './Components/slider'
+import Slider from './Components/Slider'
 import Footer from './Components/Footer'
 import Product from './Components/Product'
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
